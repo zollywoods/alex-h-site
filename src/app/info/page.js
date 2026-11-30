@@ -11,7 +11,7 @@ export default function Home() {
         <main className={styles.infoContainer}>
             <div className={styles.info}>
                 <a href="mailto:info@alexheilbron.com"> email </a>  <br/>
-                <Link href="https://www.instagram.com/a.p.heilbron/"> instagram </Link> 
+                <Link href="https://www.instagram.com/a.p.heilbron/" > instagram </Link> 
             </div>
 
             <FooterAutre/>
